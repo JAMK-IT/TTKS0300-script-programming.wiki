@@ -12,7 +12,7 @@
 
 12. Write a function, called reverse, that is given a list and it returns the list in reverse order. (Using reverse from the standard library is not allowed) Hint: pop
 
-    print reverse([1,2,3,4]) # prints [4,3,2,1]  
+    print reverse([1,2,3,4]) # prints [4,3,2,1]
     print reverse(["aa", "bb", "cc"]) # prints ["cc", "bb", "aa"]
 
 13. Write a function called sum2 that takes a number and sums all the numbers starting from 0 up to that number.
