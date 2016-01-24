@@ -4,10 +4,7 @@
 
 8. Make a function which takes 
 
-9. Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope."
-
-(tip: %)
-
+9. Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
 
 10. Create a function, called sum, that takes a list of numbers as a parameter and it returns the sum of the numbers in the list. So when given the list [1,2,3,4,5] the function should return 15, list [1,1,1,1] should return 4 etc.
 
