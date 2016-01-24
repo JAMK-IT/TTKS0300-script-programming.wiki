@@ -34,9 +34,9 @@ Write a function called sum2 that takes a number and sums all the numbers starti
 
 Write a function vowels that is a given a string and it returns the number of vowels in that string. To keep things simple, do not include ö, ä and å.
 
-print vowels("aaa") # prints: 3
-print vowels("aba") # prints: 2
-print vowels("bca") # prints: 1
+   print vowels("aaa") # prints: 3
+   print vowels("aba") # prints: 2
+   print vowels("bca") # prints: 1
 
 ## 14.
 
