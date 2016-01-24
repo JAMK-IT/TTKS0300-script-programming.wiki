@@ -6,35 +6,31 @@ Make a function called "compare" which takes two parameters, compares them and r
 
 ## 8.
 
-Make a function which takes 
+Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
 
 ## 9.
 
-Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
+Create a function, called sum, that takes a list of numbers as a parameter and it returns the sum of the numbers in the list. So when given the list [1,2,3,4,5] the function should return 15, list [1,1,1,1] should return 4 etc.
 
 ## 10.
 
-Create a function, called sum, that takes a list of numbers as a parameter and it returns the sum of the numbers in the list. So when given the list [1,2,3,4,5] the function should return 15, list [1,1,1,1] should return 4 etc.
-
-## 11.
-
 Write a function, called largest, that is given a list of numbers and the function returns the largest number in the list.
 
-## 12.
+## 11.
 
 Write a function, called reverse, that is given a list and it returns the list in reverse order. (Using reverse from the standard library is not allowed) Hint: pop
 
     print reverse([1,2,3,4]) # prints [4,3,2,1]
     print reverse(["aa", "bb", "cc"]) # prints ["cc", "bb", "aa"]
 
-## 13.
+## 12.
 
 Write a function called sum2 that takes a number and sums all the numbers starting from 0 up to that number.
 
     print sum2(3) # prints: 6  
     print sum2(12) # prints: 66
 
-## 14.
+## 13.
 
 Write a function vowels that is a given a string and it returns the number of vowels in that string. To keep things simple, do not include ö, ä and å.
 
@@ -42,7 +38,7 @@ print vowels("aaa") # prints: 3
 print vowels("aba") # prints: 2
 print vowels("bca") # prints: 1
 
-## 15.
+## 14.
 
 This assignment might be a bit complicated, but give it a try!
 
