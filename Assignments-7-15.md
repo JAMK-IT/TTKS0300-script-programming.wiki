@@ -1,8 +1,12 @@
 # Assignments - Deadline 1.2.
 
-## 7. Make a function called "compare" which takes two parameters, compares them and returns the greater number 
+## 7.
 
-## 8. Make a function which takes 
+Make a function called "compare" which takes two parameters, compares them and returns the greater number 
+
+## 8.
+
+Make a function which takes 
 
 9. Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
 
