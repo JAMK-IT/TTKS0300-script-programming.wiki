@@ -3,7 +3,6 @@
 7. Make a function called "compare" which takes two parameters, compares them and returns the greater number
 
     combare(10,20)  
-    >> 20
 
 8. Make a function which takes 
 
