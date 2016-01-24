@@ -1,8 +1,6 @@
 # Assignments - Deadline 1.2.
 
-7. Make a function called "compare" which takes two parameters, compares them and returns the greater number
-
-    combare(10,20)  
+7. Make a function called "compare" which takes two parameters, compares them and returns the greater number 
 
 8. Make a function which takes 
 
