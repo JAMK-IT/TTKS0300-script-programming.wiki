@@ -10,8 +10,7 @@
 
 11. Write a function, called largest, that is given a list of numbers and the function returns the largest number in the list.
 
-12. Write a function, called reverse, that is given a list and it returns the list in reverse order.  Hint: pop  
-  Note: Using reverse from the standard library is not allowedThe function should work like this:
+12. Write a function, called reverse, that is given a list and it returns the list in reverse order. (Using reverse from the standard library is not allowed) Hint: pop
 
     print reverse([1,2,3,4]) # prints [4,3,2,1]
     print reverse(["aa", "bb", "cc"]) # prints ["cc", "bb", "aa"]
