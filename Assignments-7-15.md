@@ -6,7 +6,7 @@ Make a function called "compare" which takes two parameters, compares them and r
 
 ## 8.
 
-Make a function called "sumDivisibleByTwo" which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
+Make a function which takes two parameters, sums them up and checks if the sum is divisible by 2. If it is print "Yes it is!" and if not "Nope." (tip: %)
 
 ## 9.
 
