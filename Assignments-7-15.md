@@ -2,7 +2,7 @@
 
 ## 7.
 
-Make a function called "compare" which takes two parameters, compares them and returns the greater number 
+Make a function called "compareNumbers" which takes two parameters, compares them and returns the greater number 
 
 ## 8.
 
