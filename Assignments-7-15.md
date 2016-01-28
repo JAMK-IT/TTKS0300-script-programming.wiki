@@ -28,7 +28,7 @@ Write a function, called reverse, that is given a list and it returns the list i
 Write a function called sum2 that takes a number and sums all the numbers starting from 0 up to that number.
 
     print sum2(3) # prints: 6  
-    print sum2(12) # prints: 66
+    print sum2(12) # prints: 78
 
 ## 13.
 
