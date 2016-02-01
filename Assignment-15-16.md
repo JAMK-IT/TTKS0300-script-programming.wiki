@@ -45,3 +45,13 @@ Use \n and ‘\t’ to format the output.
 **Omit the umlauts**
 
 **Note:** the printing must be done using iteration (for) and dict lookups(x[y] syntax), manually printing each value will not count as a correct answer
+
+# 17.
+
+Rearrange the code from previous exercises:
+
+- Make a folder called "moduuliharkka"
+ - Make a python file called "country_data" where you put the lists and dicts from the exercise 15.
+- Then make another folder called "funktio"
+ - Put the code from exercise 16. inside a function and save it as a .py file in the funktio-folder
+- Go back to your moduuliharkka-folder, make a main.py file where you import the country_data module and the funktio folder as a package
