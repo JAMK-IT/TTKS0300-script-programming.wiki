@@ -24,13 +24,13 @@ To save you from googling that stuff here is the required information:
 
 Note: Normally we would use objects to store this kind of information but we haven’t covered them yet and this assignment is about lists, tuples and dicts.
 
-Omit the umlauts (ä, ö, å etc.)
+**Omit the umlauts (ä, ö, å etc.)**
 
 # 16.
 
 Take that values from the previous assignment and write a Python script that iterates the countrycodes list, uses the codemap dict to get the key name for the country in question and print the information from the countries dict formatted like this:
 
-finland:
+'finland:
 	head honcho: Juha Sipila, who is 54 years old
 	population: 5.439000 million
 sweden:
@@ -38,11 +38,12 @@ sweden:
 	population: 9.593000 million
 norway:
 	head honcho: Erna Solberg, who is 54 years old
-	population: 5.084000 million
-Use \n and ‘\t’ to format the output. Note 1: add this to the beginning of the file to get umlauts (ä, ö etc.) to work properly (atleast on Linux and Mac OS X) and set your editor’s encoding to utf8 (default on Linux and Mac OS X):
+	population: 5.084000 million'
 
-Omit the umlauts if you’re on Windows
+Use \n and ‘\t’ to format the output.
 
-#!/usr/bin/python
-# -*- coding: utf8 -*-
-Note 2: the printing must be done using iteration (for) and dict lookups(x[y] syntax), manually printing each value will not count as a correct answer
+**Note 1:** add this to the beginning of the file to get umlauts (ä, ö etc.) to work properly (atleast on Linux and Mac OS X) and set your editor’s encoding to utf8 (default on Linux and Mac OS X):
+
+**Omit the umlauts**
+
+**Note 2:** the printing must be done using iteration (for) and dict lookups(x[y] syntax), manually printing each value will not count as a correct answer
