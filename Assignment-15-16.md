@@ -30,15 +30,15 @@ Note: Normally we would use objects to store this kind of information but we hav
 
 Take that values from the previous assignment and write a Python script that iterates the countrycodes list, uses the codemap dict to get the key name for the country in question and print the information from the countries dict formatted like this:
 
-'finland:
-	head honcho: Juha Sipila, who is 54 years old
-	population: 5.439000 million
-sweden:
-	head honcho: Stefan Lofven, who is 58 years old
-	population: 9.593000 million
-norway:
-	head honcho: Erna Solberg, who is 54 years old
-	population: 5.084000 million'
+   finland:
+	   head honcho: Juha Sipila, who is 54 years old
+	   population: 5.439000 million
+   sweden:
+	   head honcho: Stefan Lofven, who is 58 years old
+	   population: 9.593000 million
+   norway:
+	   head honcho: Erna Solberg, who is 54 years old
+	   population: 5.084000 million
 
 Use \n and ‘\t’ to format the output.
 
