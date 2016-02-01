@@ -58,3 +58,4 @@ Rearrange the code from previous exercises:
 - Call the function in the main.py script
 
 **Note:** Return just your .py files
+**Note2:** Your previous exercises don't need to work perfectly for this one, importing is the important part here
