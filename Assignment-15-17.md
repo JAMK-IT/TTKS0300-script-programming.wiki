@@ -55,7 +55,7 @@ Rearrange the code from previous exercises:
 - Then make a new folder inside the moduuliharkka-folder called "funktio" (tip: __init__)
  - Put the code from exercise 16. inside a function and save it as a .py file in the funktio-folder
 - Go back to your moduuliharkka-folder, make a main.py file where you import the country_data module and the funktio folder as a package
-- Call the function in the main.py script
+- Call the function imported in the main.py script
 
 **Note:** Return just your .py files  
 **Note2:** Your previous exercises don't need to work perfectly for this one, importing modules and packages is the important part here
