@@ -42,8 +42,6 @@ Take that values from the previous assignment and write a Python script that ite
 
 Use \n and ‘\t’ to format the output.
 
-**Note 1:** add this to the beginning of the file to get umlauts (ä, ö etc.) to work properly (atleast on Linux and Mac OS X) and set your editor’s encoding to utf8 (default on Linux and Mac OS X):
-
 **Omit the umlauts**
 
-**Note 2:** the printing must be done using iteration (for) and dict lookups(x[y] syntax), manually printing each value will not count as a correct answer
+**Note:** the printing must be done using iteration (for) and dict lookups(x[y] syntax), manually printing each value will not count as a correct answer
