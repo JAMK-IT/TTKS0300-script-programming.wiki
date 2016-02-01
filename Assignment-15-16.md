@@ -52,7 +52,7 @@ Rearrange the code from previous exercises:
 
 - Make a folder called "moduuliharkka"
  - Make a python file called "country_data" where you put the lists and dicts from the exercise 15.
-- Then make another folder called "funktio"
+- Then make a new folder inside the moduuliharkka-folder called "funktio" (tip: __init__)
  - Put the code from exercise 16. inside a function and save it as a .py file in the funktio-folder
 - Go back to your moduuliharkka-folder, make a main.py file where you import the country_data module and the funktio folder as a package
 - Call the function in the main.py script
