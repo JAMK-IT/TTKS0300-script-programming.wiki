@@ -24,8 +24,8 @@ This function adds an element to a list inside a dict of lists. Rewrite it to us
 
 	def add_to_list_in_dict(thedict, listname, element):
 	    if listname in thedict:
-	        l = thedict[listname]
-	        print("%s already has %d elements." % (listname, len(l)))
+	        listlen = thedict[listname]
+	        print("%s already has %d elements." % (listname, len(listlen)))
 	    else:
 	        thedict[listname] = []
 	        print("Created %s." % listname)
