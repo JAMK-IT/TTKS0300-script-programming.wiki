@@ -8,7 +8,7 @@ Update your function so that when the user calls the function with wrong type as
 
 # 20
 
-Make an exception which tries your new function and tells the user if he/she didn't call it with enough parameters
+Make an exception which tries your new function and tells the user if he/she had wrong amount of parameters
 
 # 21
 
