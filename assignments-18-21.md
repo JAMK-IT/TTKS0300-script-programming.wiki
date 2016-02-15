@@ -36,4 +36,4 @@ This function adds an element to a list inside a dict of lists. Rewrite it to us
             print("Added %s to %s." % (elements, listname))
 
     thedict[listname].append(element)
-    print("Added %s to %s." % (element, listname)
+    print("Added %s to %s." % (element, listname))
