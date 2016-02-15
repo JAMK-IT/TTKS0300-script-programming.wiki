@@ -32,5 +32,5 @@ This function adds an element to a list inside a dict of lists. Rewrite it to us
         else:
             thedict[listname] = []
             print("Created %s." % listname)
-            thedict[listname].append(element)
-            print("Added %s to %s." % (element, listname))
+            thedict[listname].append(elements)
+            print("Added %s to %s." % (elements, listname))
