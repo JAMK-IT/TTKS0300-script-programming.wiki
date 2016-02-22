@@ -77,3 +77,37 @@ Example output:
     Guess 5/5: 12  
     sorry, try again!  
     game over, you lost! the correct number was 9  
+
+# 29
+
+Write a Python script that mimics the `cat` UNIX tool. `cat` reads a given file and prints it’s content to **stdout**. In other words, you have to write an application that reads a filename **from the command line arguments (sys.argv list)**. So if you execute the application from the **command line** (cmd on Windows) like this
+
+python assignment21.py test.txt
+contents of test.txt get printed out if the file exists. And if you execute the application like this:
+
+python assignment21.py test2.txt
+Contents of the file test2.txt get printed out.
+
+Note that both test.txt and test2.txt have to be in the same folder as assignment21.py.
+
+The whole point with these command line arguments is that you can print out different files without changing the Python code
+
+Optional:
+
+If no command line arguments are given the program should print an error “not enough arguments”. Hint: sys.argv is a list (remember len())
+If the file is not found or it cannot be read the exception should be handled and an error message should be printed (the relevant exception is IOError)
+Example output:
+
+    $ python assignment21.py players.txt
+    Lee Sedol
+    Park Junghwan
+    Xie He
+    Chen Yaoye
+    Tan Xiao
+    Iyama Yuta
+    Piao Wenyao
+    Gu Li
+    Kong Jie
+    Jian Weijie
+    Zhou Ruiyan
+    Ida Atsushi
