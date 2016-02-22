@@ -58,22 +58,22 @@ Requirements:
 
 Example output:
 
-++ Guessing Game ++
-Guess a number between 0 and 20 !
-Guess 1/5: a
-Not a number, try again
-Guess 1/5: 999
-The guess should be between 0 and 20, try again
-Guess 1/5: -1000
-The guess should be between 0 and 20, try again
-Guess 1/5: 10
-sorry, try again!
-Guess 2/5: 5
-sorry, try again!
-Guess 3/5: 4
-sorry, try again!
-Guess 4/5: 11
-sorry, try again!
-Guess 5/5: 12
-sorry, try again!
-game over, you lost! the correct number was 9
+    ++ Guessing Game ++  
+    Guess a number between 0 and 20 !  
+    Guess 1/5: a  
+    Not a number, try again  
+    Guess 1/5: 999  
+    The guess should be between 0 and 20, try again  
+    Guess 1/5: -1000  
+    The guess should be between 0 and 20, try again  
+    Guess 1/5: 10  
+    sorry, try again!  
+    Guess 2/5: 5  
+    sorry, try again!  
+    Guess 3/5: 4  
+    sorry, try again!  
+    Guess 4/5: 11  
+    sorry, try again!  
+    Guess 5/5: 12  
+    sorry, try again!  
+    game over, you lost! the correct number was 9  
