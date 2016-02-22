@@ -27,3 +27,11 @@ In other words, the function should work like this:
     print calculator("add", 1, 2) # should print 3
     print calculator("sub", 1, 2) # should print -1
     print calculator("multiply", 1, 2) # should print 2
+
+# 25
+
+Add a `"divide"` operation to your calculator from the previous assignment and make sure it can handle division by zero(use `try` and `except`). If a division by zero occurs return `None`.
+
+What happens when you try to divide 5⁄2? Try to come up with a reason why the result is a bit off.
+
+**Note:** Returning `None` like this is usually not the correct choice, but in this case it is done for simplicity.
