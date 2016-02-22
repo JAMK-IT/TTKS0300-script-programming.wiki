@@ -101,7 +101,7 @@ Optional:
 
 Example output:
 
-    $ python assignment21.py players.txt
+    $ python assignment29.py players.txt
     Lee Sedol
     Park Junghwan
     Xie He
