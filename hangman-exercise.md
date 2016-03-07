@@ -13,37 +13,38 @@ Write a hangman game in Python. The game should
 
 Start by breaking the assignment down to pieces:
 
-Write a function that reads the the file and returns a list of the words.
-Write a function that calls the previous function, picks a word from the list and returns it to the caller.
-Write a function that takes a string (the correct word) and a list of characters (correct guesses) and returns the string in the correct format (e.g. _a____o_)
-Write a function that determines whether or not the user’s guess is valid
-Write a function that takes a string (the correct word) and a character and returns whether or not the character is in the string.
+- Write a function that reads the the file and returns a list of the words.
+- Write a function that calls the previous function, picks a word from the list and returns it to the caller.
+- Write a function that takes a string (the correct word) and a list of characters (correct guesses) and returns the string in the correct format (e.g. _a____o_)
+- Write a function that determines whether or not the user’s guess is valid
+- Write a function that takes a string (the correct word) and a character and returns whether or not the character is in the string.
+
 Example game:
 
-Hangman game!
-The word has 6 letters
-Guess: a
-wrong, sorry. You have 6 attempts left
-______
-Guess: s
-correct!
-s_____
-Guess: j
-wrong, sorry. You have 5 attempts left
-s_____
-Guess: AA
-Not a valid guess, try again
-Guess: A
-Not a valid guess, try again
-Guess: u
-correct!
-su____
-Guess: m
-correct!
-summ__
-Guess: e
-correct!
-summe_
-Guess: r
-correct!
-summer
+    Hangman game!
+    The word has 6 letters
+    Guess: a
+    wrong, sorry. You have 6 attempts left
+    ______
+    Guess: s
+    correct!
+    s_____
+    Guess: j
+    wrong, sorry. You have 5 attempts left
+    s_____
+    Guess: AA
+    Not a valid guess, try again
+    Guess: A
+    Not a valid guess, try again
+    Guess: u
+    correct!
+    su____
+    Guess: m
+    correct!
+    summ__
+    Guess: e
+    correct!
+    summe_
+    Guess: r
+    correct!
+    summer
