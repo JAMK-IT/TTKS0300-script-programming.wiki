@@ -7,7 +7,7 @@ Write a Python script that acts a simple calculator. The script should present t
 - If the user attempts to divide by zero the program should print an error message.
 - Print the result as a float If the user inputs -1 when choosing the action, the program should terminate.
 
-**Try to utilize the fact that Python has functions as first class values!** (you can for example place anonymous functions inside a variables and call them or use reduce function)
+**Try to utilize the fact that Python has functions as first class values!** You can for example place anonymous functions inside a variables and call them or use reduce function.
 
 Example execution:
 
