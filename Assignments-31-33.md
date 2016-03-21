@@ -65,19 +65,22 @@ Here’s an example output from the finished program:
     bob d3344
 
 #33
-Add a function to the previous program called filter_by_course(). The function takes 2 parameters, the list of Student instances and a course name. The function then returns a list of Student instances that are on the course specified by the second parameter.
 
-Call the function and print out the names and student IDs of each student on the list returned by filter_by_course()
+Add a function to the previous program called `filter_by_course()`. The function takes 2 parameters, the list of `Student` instances and a course name. The function then returns a list of `Student` instances that are on the course specified by the second parameter.
 
-Here’s a program to demonstrate the usage of filter_by_course()
+Call the function and print out the names and student IDs of each student on the list returned by `filter_by_course()`
 
-students = read_student_data("student_data.txt")
-math2_students = filter_by_course(students, "mathematics 2")
+Here’s a program to demonstrate the usage of `filter_by_course()`
 
-# print names and ids of each student in the math2_students list
-# you will have to do this part yourself ;)
+    students = read_student_data("student_data.txt")
+    math2_students = filter_by_course(students, "mathematics 2")
+
+    # print names and ids of each student in the math2_students list
+    # you will have to do this part yourself ;)
+
 And here’s the example output with the example file provided in the previous assignment:
 
-josie f5678
-alice d2233
+    josie f5678
+    alice d2233
+
 HINT: use filter() inside the filter_by_course() function!
