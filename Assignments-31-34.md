@@ -1,4 +1,4 @@
-#24
+#31
 Write a class called Student. The class should the following member variables:
 
 age
@@ -32,7 +32,7 @@ produces the following output:
 ['network programming', "mathematics"]
 HINT: You have to define a list as a member variable of student to which you append things with add_course(). This list should not be passed as a parameter to __init__, but __init__ should create it
 
-#25
+#32
 Use the Student class created in the previous assignment and create a program that reads a list of students from a file and instantiates Student objects based on the data in the file. The data in the file should be formatted like this:
 
 name;age;student_id;course1,course2,course3
@@ -56,7 +56,8 @@ josie f5678
 adam f1122
 alice d2233
 bob d3344
-#26
+
+#33
 Add a function to the previous program called filter_by_course(). The function takes 2 parameters, the list of Student instances and a course name. The function then returns a list of Student instances that are on the course specified by the second parameter.
 
 Call the function and print out the names and student IDs of each student on the list returned by filter_by_course()
