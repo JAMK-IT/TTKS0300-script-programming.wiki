@@ -23,6 +23,13 @@ Tee funktio joka ottaa parametreiksi merkkijonon sekä listan numeroita. Funktio
 
 ### Rästi 2
 
+Tee scripti joka lukee tiedoston ja luo uuden tiedoston johon kirjoittaa luetun tiedoston sisällön
+
+- Ohjelma pyytää käyttäjää kirjoittamaan luettavan sekä luotavan tiedoston nimet
+- Ohjelmassa on virheenkäsittely sen varalta että luettavaa tiedostoa ei ole olemassa
+ - Ohjelma pysäytetään heti jos kyseinen virhe tulee (tarvitset importata tata varten erään paketin)
+- Lopuksi ohjelma tulostaa että "tiedosto2.txt on nyt luotu!", tai mikä tahansa uuden tiedoston nimi onkaan
+
 ### Rästi 3
 
 ### Rästi 4
