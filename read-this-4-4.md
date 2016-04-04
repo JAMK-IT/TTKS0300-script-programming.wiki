@@ -18,7 +18,7 @@ Tee funktio joka ottaa parametreiksi merkkijonon sekä listan numeroita. Funktio
 - Jos merkkijono on "kertaa" niin se kertaa luvut
 - Jos merkkijono on "jako" niin se jakaa luvut
  - Jakolaskusta pitää tulokseksi tulla murtoluku (float)
- - Jakolaskuun pitää tehdä virheenkäsittely siltä varalta että käyttäjä jakaa nollalla!
+ - Ohjelmaan pitää tehdä virheenkäsittely siltä varalta että käyttäjä jakaa nollalla.
 - Jos annetussa merkkijonossa on kirjoitusvirhe, kysyy ohjelma käyttäjältä että kirjoittiko se varmasti oikein
 
 ### Rästi 2
