@@ -32,4 +32,21 @@ Tee scripti joka lukee tiedoston ja luo uuden tiedoston johon kirjoittaa luetun 
 
 ### Rästi 3
 
+Tee luokka nimelta Ostoskori
+
+- Luokassa kuuluu olla muuttujat:
+ - asiakas
+ - sisalto
+ - hinta
+- Luokassa kuuluu olla tulostusmetodit jokaiselle muuttujalle, jotka palauttavat muuttujan
+- Luokassa kuuluu olla metodi joka ottaa parametriksi tuotteen ja joka lisää sen ostoskorin sisältöön
+- Luokassa kuuluu olla metodi laske_alennus joka ottaa parametriksi alennusprosentin ja laskee ja palauttaa uuden alennetun hinnan alennusprosentin mukaan
+
+Taman jalkeen tee uusi olio jolle annat:
+- asiakkaan nimen merkkijonona
+- ostoskorin sisallon listana
+- alennuksen liukulukuna
+
+Testaa lopuksi lisätä tuotteenlisäysmetodilla tuote, aja ostoskorin sisällön tulostusmetodi, sekä alennusmetodi haluamallasi alennusprosentilla
+
 ### Rästi 4
