@@ -2,7 +2,16 @@
 
 **Tänään ei kontaktia!**  
 
-Yritän tarkastella loput tehtävät tänään/alkuviikon aikana. Niistä voi päätellä oman arvosanansa. Jos tehtäviä on palautettu vähän alle 50% niin on mahdollista tehdä rästitehtävät ensi viikon maanantaiksi.
+Yritän tarkastella loput tehtävät tänään/alkuviikon aikana. Niistä voi päätellä oman arvosanansa. Jos tehtäviä on palautettu  alle 50% niin on mahdollista tehdä rästitehtävät ensi viikon maanantaiksi.
 
 ## Rästitehtävät
 
+Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan koodistasi ja perustelemaan ratkaisujasi sillä haastattelen maanantaina jokaisen rästit tehneen.
+
+### Rästi 1
+
+### Rästi 2
+
+### Rästi 3
+
+### Rästi 4
