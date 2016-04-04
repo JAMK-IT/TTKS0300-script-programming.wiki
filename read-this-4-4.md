@@ -4,6 +4,8 @@
 
 Yritän tarkastella loput tehtävät tänään/alkuviikon aikana. Niistä voi päätellä oman arvosanansa. Jos tehtäviä on palautettu  alle 50% niin on mahdollista tehdä rästitehtävät ensi viikon maanantaiksi.
 
+Ensi viikolla tunneille rästitehtävän tehneet ja ne joilla on sanottavaa esim omaan arvosanaansa liittyen. Kurssipalautelomake tulee Asioon ja se pitää olla annettuna ennenkä saa arvosanan kurssista.
+
 ## Rästitehtävät
 
 Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan koodistasi ja perustelemaan ratkaisujasi sillä haastattelen maanantaina jokaisen rästit tehneen.
