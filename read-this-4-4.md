@@ -47,6 +47,6 @@ Tee luokka nimelta Ostoskori
 Taman jalkeen tee uusi olio jolle annat:
 - asiakkaan nimen merkkijonona
 - ostoskorin sisallon listana
-- ostosten hinnan
+- ostosten hinnan liukulukuna
 
 Testaa lopuksi lisätä tuotteenlisäysmetodilla tuote, aja ostoskorin sisällön tulostusmetodi, sekä alennusmetodi haluamallasi alennusprosentilla
