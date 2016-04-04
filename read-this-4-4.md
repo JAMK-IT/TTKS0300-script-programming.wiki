@@ -8,7 +8,7 @@ Ensi viikolla tunneille rästitehtävän tehneet ja ne joilla on sanottavaa esim
 
 ## Rästitehtävät
 
-Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan koodistasi ja perustelemaan ratkaisujasi sillä haastattelen maanantaina jokaisen rästit tehneen.
+Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan koodistasi ja perustelemaan ratkaisujasi sillä haastattelen maanantaina jokaisen rästit tehneen. Valmistaudu myös esittelemään aiemmin palautettuja tehtäviä.
 
 ### Rästi 1
 
@@ -48,5 +48,3 @@ Taman jalkeen tee uusi olio jolle annat:
 - alennuksen liukulukuna
 
 Testaa lopuksi lisätä tuotteenlisäysmetodilla tuote, aja ostoskorin sisällön tulostusmetodi, sekä alennusmetodi haluamallasi alennusprosentilla
-
-### Rästi 4
