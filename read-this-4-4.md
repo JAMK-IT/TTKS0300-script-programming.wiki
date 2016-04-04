@@ -10,6 +10,8 @@ Ensi viikolla tunneille rästitehtävän tehneet ja ne joilla on sanottavaa esim
 
 Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan koodistasi ja perustelemaan ratkaisujasi sillä haastattelen maanantaina jokaisen rästit tehneen. Valmistaudu myös esittelemään aiemmin palautettuja tehtäviä.
 
+Jos tehtävänannossa on epäselkeyttä niin käykää kysymässä minulta tarkennusta D555 tai sähköpostilla.
+
 ### Rästi 1
 
 Tee funktio joka ottaa parametreiksi merkkijonon sekä listan numeroita. Funktio etsii listan pienimmän ja listan isoimman luvun ja sen jälkeen:
