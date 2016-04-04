@@ -12,6 +12,15 @@ Rästitehtävät palautetaan ensi maanantaiksi Optimaan. Ole valmis kertomaan ko
 
 ### Rästi 1
 
+Tee funktio joka ottaa parametreiksi merkkijonon sekä listan numeroita. Funktio etsii listan pienimmän ja listan isoimman luvun ja sen jälkeen:
+
+- Jos merkkijono on "plus" niin se summaa luvut, jos "miinus" niin se laskee erotuksen
+- Jos merkkijono on "kertaa" niin se kertaa luvut
+- Jos merkkijono on "jako" niin se jakaa luvut
+ - Jakolaskusta pitää tulokseksi tulla murtoluku (float)
+ - Jos jakolaskussa jaetaan nollalla, pitää tehdä virheenkäsittely joka sanoo käyttäjälle että jaoit nollalla!
+- Jos annetussa merkkijonossa on kirjoitusvirhe, kysyy ohjelma käyttäjältä että kirjoittiko se varmasti oikein
+
 ### Rästi 2
 
 ### Rästi 3
