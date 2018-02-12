@@ -22,7 +22,7 @@ Make Error handling for following errors and test them with small scripts:
 
 This function adds an element to a list inside a dict of lists. Rewrite it to use a try-except statement which handles a possible KeyError if the list with the name provided doesn’t exist in the dictionary yet, instead of checking beforehand whether it does. Include `else` and `finally` clauses in your try-except block:
 
-    thedict = [] # You can use existing dict as well
+    thedict = {} # You can use existing dict as well
 
     # function takes a dict, a list name and the element
     def add_to_list_in_dict(thedict, listname, element):
